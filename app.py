@@ -7,26 +7,6 @@ from src.screens.student_screen import student_screen
 
 from src.components.dialog_auto_enroll import auto_enroll_dialog
 
-st.markdown("""
-<style>
-
-/* Change all headings to black */
-h1, h2, h3, h4, h5, h6 {
-    color: #000000 !important;
-}
-
-/* Streamlit markdown headings */
-.stMarkdown h1,
-.stMarkdown h2,
-.stMarkdown h3,
-.stMarkdown h4,
-.stMarkdown h5,
-.stMarkdown h6 {
-    color: #000000 !important;
-}
-
-</style>
-""", unsafe_allow_html=True)
 
 
 def main():

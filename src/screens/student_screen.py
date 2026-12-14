@@ -3,6 +3,7 @@ import streamlit as st
 import time
 import numpy as np
 
+
 from PIL import Image
 
 from src.ui.base_layout import style_background_dashboard, style_base_layout
@@ -78,10 +79,11 @@ def student_dashboard():
 
         def unenroll_button():
             if st.button(
-                "Unenroll from this course",
-                type='tertiary',
-                width='stretch',
-                icon=':material/delete_forever:'
+               "Unenroll from this course",
+                type="secondary",
+                use_container_width=True,
+                icon=':material/delete_forever:',
+                key=f"unenroll_{sub['subject_id']}"
             ):
                 unenroll_student_to_subject(student_id, sid)
                 st.toast(f"Unenrolled from {sub['name']} successfully!")
