@@ -1,6 +1,6 @@
 streamlit
-supabase
-# Utilities
+supabase>=2.0.0
+
 numpy
 pandas
 
@@ -10,7 +10,7 @@ dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
-#Databases
+
 
 bcrypt
 segno
